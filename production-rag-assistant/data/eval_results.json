@@ -1,0 +1,197 @@
+{
+  "bm25": {
+    "mode": "bm25",
+    "questions": 102,
+    "answerable": 84,
+    "recall@5": 0.9881,
+    "mrr": 0.9508,
+    "ndcg@5": 0.9601,
+    "citation_accuracy": 0.9286,
+    "answer_keyword_accuracy": 0.8214,
+    "abstention_correctness": 0.8333,
+    "failures": [
+      {
+        "question": "When does a robot stop taking jobs and go charge itself?",
+        "expected": "battery-guide",
+        "got": "robot-arm-manual",
+        "abstained": true
+      },
+      {
+        "question": "What stops a release from shipping if quality is too low?",
+        "expected": "deployment-runbook",
+        "got": "battery-guide",
+        "abstained": true
+      },
+      {
+        "question": "How long do we keep camera pictures from the robots?",
+        "expected": "data-platform",
+        "got": "maintenance-guide",
+        "abstained": true
+      },
+      {
+        "question": "How often does a robot get serviced?",
+        "expected": "maintenance-guide",
+        "got": "deployment-runbook",
+        "abstained": true
+      },
+      {
+        "question": "Are incident reviews about blaming whoever caused it?",
+        "expected": "incident-response",
+        "got": "safety-policy",
+        "abstained": false
+      },
+      {
+        "question": "How do I authenticate against the fleet service?",
+        "expected": "api-guide",
+        "got": "data-platform",
+        "abstained": false
+      },
+      {
+        "question": "What is the purchase price of the Atlas-6 robot arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "What is the warranty period for the Atlas-6 arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "How many employees work at the Bangalore office?",
+        "expected": "abstain",
+        "got": "leave-policy",
+        "abstained": false
+      }
+    ]
+  },
+  "hybrid": {
+    "mode": "hybrid",
+    "questions": 102,
+    "answerable": 84,
+    "recall@5": 0.9881,
+    "mrr": 0.9508,
+    "ndcg@5": 0.9601,
+    "citation_accuracy": 0.9286,
+    "answer_keyword_accuracy": 0.8333,
+    "abstention_correctness": 0.8333,
+    "failures": [
+      {
+        "question": "When does a robot stop taking jobs and go charge itself?",
+        "expected": "battery-guide",
+        "got": "robot-arm-manual",
+        "abstained": true
+      },
+      {
+        "question": "What stops a release from shipping if quality is too low?",
+        "expected": "deployment-runbook",
+        "got": "battery-guide",
+        "abstained": true
+      },
+      {
+        "question": "How long do we keep camera pictures from the robots?",
+        "expected": "data-platform",
+        "got": "maintenance-guide",
+        "abstained": true
+      },
+      {
+        "question": "How often does a robot get serviced?",
+        "expected": "maintenance-guide",
+        "got": "deployment-runbook",
+        "abstained": true
+      },
+      {
+        "question": "Are incident reviews about blaming whoever caused it?",
+        "expected": "incident-response",
+        "got": "safety-policy",
+        "abstained": false
+      },
+      {
+        "question": "How do I authenticate against the fleet service?",
+        "expected": "api-guide",
+        "got": "data-platform",
+        "abstained": false
+      },
+      {
+        "question": "What is the purchase price of the Atlas-6 robot arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "What is the warranty period for the Atlas-6 arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "How many employees work at the Bangalore office?",
+        "expected": "abstain",
+        "got": "leave-policy",
+        "abstained": false
+      }
+    ]
+  },
+  "hybrid_rerank": {
+    "mode": "hybrid_rerank",
+    "questions": 102,
+    "answerable": 84,
+    "recall@5": 0.9881,
+    "mrr": 0.9583,
+    "ndcg@5": 0.9658,
+    "citation_accuracy": 0.9405,
+    "answer_keyword_accuracy": 0.8333,
+    "abstention_correctness": 0.8333,
+    "failures": [
+      {
+        "question": "When does a robot stop taking jobs and go charge itself?",
+        "expected": "battery-guide",
+        "got": "safety-policy",
+        "abstained": true
+      },
+      {
+        "question": "What stops a release from shipping if quality is too low?",
+        "expected": "deployment-runbook",
+        "got": "battery-guide",
+        "abstained": true
+      },
+      {
+        "question": "How long do we keep camera pictures from the robots?",
+        "expected": "data-platform",
+        "got": "maintenance-guide",
+        "abstained": true
+      },
+      {
+        "question": "How often does a robot get serviced?",
+        "expected": "maintenance-guide",
+        "got": "deployment-runbook",
+        "abstained": true
+      },
+      {
+        "question": "Are incident reviews about blaming whoever caused it?",
+        "expected": "incident-response",
+        "got": "safety-policy",
+        "abstained": false
+      },
+      {
+        "question": "What is the purchase price of the Atlas-6 robot arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "What is the warranty period for the Atlas-6 arm?",
+        "expected": "abstain",
+        "got": "robot-arm-manual",
+        "abstained": false
+      },
+      {
+        "question": "How many employees work at the Bangalore office?",
+        "expected": "abstain",
+        "got": "leave-policy",
+        "abstained": false
+      }
+    ]
+  }
+}

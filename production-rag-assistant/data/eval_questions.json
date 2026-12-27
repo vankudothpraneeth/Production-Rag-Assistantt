@@ -1,0 +1,638 @@
+[
+  {
+    "question": "What payload capacity and reach does the Atlas-6 robot arm have?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "6 kilogram",
+    "answerable": true
+  },
+  {
+    "question": "How long does the Atlas-6 boot sequence take?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "45 seconds",
+    "answerable": true
+  },
+  {
+    "question": "What happens when an Atlas-6 joint limit is exceeded?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "protective stop",
+    "answerable": true
+  },
+  {
+    "question": "Why must end effector mass be entered in payload configuration?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "path deviation",
+    "answerable": true
+  },
+  {
+    "question": "How quickly does the emergency stop cut drive power?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "100 milliseconds",
+    "answerable": true
+  },
+  {
+    "question": "What is the speed override cap during teach mode?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "25 percent",
+    "answerable": true
+  },
+  {
+    "question": "What battery chemistry and voltage does the mobile robot fleet use?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "lithium iron phosphate",
+    "answerable": true
+  },
+  {
+    "question": "How long does a full charge from 20 percent take?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "90 minutes",
+    "answerable": true
+  },
+  {
+    "question": "At what charge level does the fleet manager stop assigning new tasks?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "25 percent",
+    "answerable": true
+  },
+  {
+    "question": "What cell voltage imbalance means a pack should go to the battery lab?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "80 millivolts",
+    "answerable": true
+  },
+  {
+    "question": "What charge level is recommended for storing packs longer than two weeks?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "40 and 60 percent",
+    "answerable": true
+  },
+  {
+    "question": "What should you do if a battery pack vents gas?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "evacuate",
+    "answerable": true
+  },
+  {
+    "question": "How often is the warehouse robot safety policy reviewed?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "six months",
+    "answerable": true
+  },
+  {
+    "question": "What must trained operators carry inside an active robot zone?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "emergency stop fob",
+    "answerable": true
+  },
+  {
+    "question": "What speed do mobile robots limit to when a person is within three metres?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "0.5 metres per second",
+    "answerable": true
+  },
+  {
+    "question": "Within what time must robot incidents be reported?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "24 hours",
+    "answerable": true
+  },
+  {
+    "question": "How long is the new operator safety course?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "two-day",
+    "answerable": true
+  },
+  {
+    "question": "Who may remove a lockout tagout lock?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "person who fitted the lock",
+    "answerable": true
+  },
+  {
+    "question": "How often do robot software releases ship?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "every two weeks",
+    "answerable": true
+  },
+  {
+    "question": "How long do canary robots run a new release before wider rollout?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "24 hours",
+    "answerable": true
+  },
+  {
+    "question": "How quickly do robots report a restored version after rollback?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "ten minutes",
+    "answerable": true
+  },
+  {
+    "question": "What test coverage level blocks deployments automatically?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "80 percent",
+    "answerable": true
+  },
+  {
+    "question": "How long is a release monitored closely after shipping?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "48 hours",
+    "answerable": true
+  },
+  {
+    "question": "Where does robot configuration live?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "version-controlled YAML",
+    "answerable": true
+  },
+  {
+    "question": "How do robots stream telemetry to the data platform?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "MQTT",
+    "answerable": true
+  },
+  {
+    "question": "Where do cleaned deduplicated records get loaded for SQL analysis?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "warehouse",
+    "answerable": true
+  },
+  {
+    "question": "What happens to records that fail data quality validation?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "quarantined",
+    "answerable": true
+  },
+  {
+    "question": "How long is raw telemetry retained?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "13 months",
+    "answerable": true
+  },
+  {
+    "question": "How are customer-identifiable fields handled for analysts?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "masked",
+    "answerable": true
+  },
+  {
+    "question": "How often does the fleet health dashboard refresh?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "five minutes",
+    "answerable": true
+  },
+  {
+    "question": "How often is preventive maintenance scheduled?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "500 operating hours",
+    "answerable": true
+  },
+  {
+    "question": "How much grease should be used per arm joint?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "30 grams",
+    "answerable": true
+  },
+  {
+    "question": "What belt tension deflection means the belt must be replaced?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "12 millimetres",
+    "answerable": true
+  },
+  {
+    "question": "When must lidar and camera sensors be calibrated?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "after any collision",
+    "answerable": true
+  },
+  {
+    "question": "How many spare drive motors should the site store keep?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "two",
+    "answerable": true
+  },
+  {
+    "question": "Why are complete maintenance records required?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "warranty claims",
+    "answerable": true
+  },
+  {
+    "question": "How many days of annual leave do full-time employees receive?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "24 days",
+    "answerable": true
+  },
+  {
+    "question": "How much paid sick leave is available per year?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "12 days",
+    "answerable": true
+  },
+  {
+    "question": "How much paid parental leave do primary caregivers receive?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "26 weeks",
+    "answerable": true
+  },
+  {
+    "question": "Within how many days must a compensatory day off be taken?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "60 days",
+    "answerable": true
+  },
+  {
+    "question": "How many unused annual leave days can be carried over?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "five",
+    "answerable": true
+  },
+  {
+    "question": "Within what time must managers approve or decline leave requests?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "three working days",
+    "answerable": true
+  },
+  {
+    "question": "How far in advance should travel be booked through the portal?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "14 days",
+    "answerable": true
+  },
+  {
+    "question": "What is the daily meal expense limit while travelling?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "60 dollars",
+    "answerable": true
+  },
+  {
+    "question": "At what rate is personal vehicle mileage reimbursed?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "45 cents per kilometre",
+    "answerable": true
+  },
+  {
+    "question": "Within how many days must expense claims be submitted?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "30 days",
+    "answerable": true
+  },
+  {
+    "question": "What expense amount can managers approve?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "1000 dollars",
+    "answerable": true
+  },
+  {
+    "question": "How often must corporate cards be reconciled?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "monthly",
+    "answerable": true
+  },
+  {
+    "question": "What does a severity one incident mean?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "full fleet outage",
+    "answerable": true
+  },
+  {
+    "question": "How quickly must the on-call engineer acknowledge a page?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "15 minutes",
+    "answerable": true
+  },
+  {
+    "question": "How often are updates posted during a major incident?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "every 30 minutes",
+    "answerable": true
+  },
+  {
+    "question": "Within what time is a post-incident review held?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "five working days",
+    "answerable": true
+  },
+  {
+    "question": "Who may roll back a deployment during customer impact?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "on-call engineer",
+    "answerable": true
+  },
+  {
+    "question": "Who decides when a severity one incident is resolved?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "incident commander",
+    "answerable": true
+  },
+  {
+    "question": "How does the fleet API authenticate clients?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "OAuth 2.0",
+    "answerable": true
+  },
+  {
+    "question": "What is the API rate limit per client?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "600 requests per minute",
+    "answerable": true
+  },
+  {
+    "question": "Which HTTP status is returned when the rate limit is exceeded?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "429",
+    "answerable": true
+  },
+  {
+    "question": "How are webhook payloads secured?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "HMAC signature",
+    "answerable": true
+  },
+  {
+    "question": "What is the maximum page size for list endpoints?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "100 items",
+    "answerable": true
+  },
+  {
+    "question": "How long are deprecated API versions supported?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "twelve months",
+    "answerable": true
+  },
+  {
+    "question": "How heavy a load can the six-axis arm lift?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "6 kilogram",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What happens if I hit the big red button on the arm?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "100 milliseconds",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "When does a robot stop taking jobs and go charge itself?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "25 percent",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How should spare packs be kept during a long shutdown?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "40 and 60 percent",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How fast can a mobile robot move when someone is nearby?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "0.5 metres per second",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What paperwork is needed before fixing a robot inside its cell?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "lockout tagout",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "If a release breaks the fleet, how do we go back to the old version?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "previous release",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What stops a release from shipping if quality is too low?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "80 percent",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "Where do analysts run SQL over cleaned robot records?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "warehouse",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How long do we keep camera pictures from the robots?",
+    "expected_doc": "data-platform",
+    "answer_keyword": "30 days",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How often does a robot get serviced?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "500 operating hours",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What target is used when recalibrating the cameras?",
+    "expected_doc": "maintenance-guide",
+    "answer_keyword": "checkerboard",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "Can I carry unused holidays into next year?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "five",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "Do I need a doctor note for a long sick absence?",
+    "expected_doc": "leave-policy",
+    "answer_keyword": "medical certificate",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What can I claim for food while on a work trip?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "60 dollars",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "Who signs off a really large expense claim?",
+    "expected_doc": "expense-policy",
+    "answer_keyword": "department head",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How fast must the person on call respond to a page?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "15 minutes",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "Are incident reviews about blaming whoever caused it?",
+    "expected_doc": "incident-response",
+    "answer_keyword": "blameless",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How do I authenticate against the fleet service?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "OAuth 2.0",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How do I fetch the next page of API results?",
+    "expected_doc": "api-guide",
+    "answer_keyword": "cursor",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What is the arm's maximum reach in millimetres?",
+    "expected_doc": "robot-arm-manual",
+    "answer_keyword": "900 millimetre",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How many charge cycles before a pack degrades noticeably?",
+    "expected_doc": "battery-guide",
+    "answer_keyword": "2000",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What vest must operators wear in the robot area?",
+    "expected_doc": "safety-policy",
+    "answer_keyword": "high-visibility",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "How are robot settings files reviewed before rollout?",
+    "expected_doc": "deployment-runbook",
+    "answer_keyword": "peer review",
+    "answerable": true,
+    "hard": true
+  },
+  {
+    "question": "What is the purchase price of the Atlas-6 robot arm?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Who is the chief executive officer of the company?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What salary does a robot operator earn per month?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Which customers bought robots last quarter?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What is the warranty period for the Atlas-6 arm?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "How many employees work at the Bangalore office?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What is the capital city of France?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Who won the football world cup in 2022?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "How do I bake a chocolate cake at home?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What is the current stock price of the company?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Which movies are playing at the cinema this weekend?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "How many moons does the planet Jupiter have?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What is the recipe for a spicy chicken curry?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Who wrote the novel Pride and Prejudice?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What is the weather forecast for tomorrow in London?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "How do I change a bicycle tyre inner tube?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "What year did humans first land on the Moon?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  },
+  {
+    "question": "Which airline offers the cheapest flights to Tokyo?",
+    "expected_doc": null,
+    "answer_keyword": null,
+    "answerable": false
+  }
+]

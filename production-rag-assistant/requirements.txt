@@ -1,0 +1,9 @@
+# Light core — runs instantly offline, no API key, no GPU, no downloads.
+# Python 3.10+
+streamlit>=1.50,<2.0  # width='stretch' API (use_container_width deprecated)
+pandas>=2.2,<3.0
+plotly>=5.24,<7.0
+pypdf>=4.2,<7.0
+requests>=2.32,<3.0
+fastapi>=0.110,<1.0
+uvicorn>=0.29,<1.0

@@ -1,0 +1,6 @@
+# Full-AI setup: real embeddings, cross-encoder reranker, Docling PDFs.
+# Heavy (torch) — local/Docker only. Streamlit Cloud uses requirements.txt.
+-r requirements.txt
+sentence-transformers>=3.0,<6.0
+docling>=2.0,<4.0
+ollama>=0.3,<2.0
